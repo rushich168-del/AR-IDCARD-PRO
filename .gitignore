@@ -1,0 +1,36 @@
+# Office temporary files
+~$*
+**/~$*
+
+# Generated output
+Output/*
+!Output/.gitkeep
+!Output/DOCX/
+!Output/PDF/
+!Output/Reports/
+Output/DOCX/*
+!Output/DOCX/.gitkeep
+Output/PDF/*
+!Output/PDF/.gitkeep
+Output/Reports/*
+!Output/Reports/.gitkeep
+
+# Generated logs
+Logs/*
+!Logs/.gitkeep
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.log
+*.docm
+
+# Local generated artifacts
+*.pdf
+*.docx
+!Templates/*.docx
+!Excel/*.xlsx
+
+# Office temp files must stay ignored after document exceptions
+~$*
+**/~$*
